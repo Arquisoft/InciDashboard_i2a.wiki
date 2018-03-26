@@ -35,8 +35,9 @@ cd ..
 ### Running the application
 
 Run the following command in the cmd in order to execute the program..
+```
 java -jar .jar
-
+```
 To access the application interface you shall access to localhost:8082 in your web browser.
 
 
