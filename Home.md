@@ -1,5 +1,14 @@
 Welcome to the InciDashboard_i2a wiki!
 
+The incidence dashboard will be used by the incident management staff, and can visualize and manage the incidents that appear in the system. 
+The incidents are shown in a map, according to their location and are clustered if they are close to each other.
+Each operator can see the incidents that have been assigned, and can manage them.
+
+### Contributors
+* Jesús Atorrasagasti
+* Juan Aza
+* Lorena Castillero
+
 ### Prepare files for running process
 In order to run the application in batch format we should first generate the .jar file needed in the running process. This will all be done by typing the following command while been located in the folder where we have the pom.xml file.
 
@@ -29,3 +38,5 @@ Run the following command in the cmd in order to execute the program..
 java -jar .jar
 
 To access the application interface you shall access to localhost:8082 in your web browser.
+
+
