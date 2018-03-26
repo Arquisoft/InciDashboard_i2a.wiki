@@ -4,6 +4,8 @@ The incidence dashboard will be used by the incident management staff, and can v
 The incidents are shown in a map, according to their location and are clustered if they are close to each other.
 Each operator can see the incidents that have been assigned, and can manage them.
 
+The incidents are reported by the InciManagement program, which sends them via a Kafka server if they meet some specific requirements. These Kafka messages are continuously being listened by the InciDashboard and shown in the web application.
+
 ### Contributors
 * Jesús Atorrasagasti
 * Juan Aza
