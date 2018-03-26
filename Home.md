@@ -23,7 +23,7 @@ mv .jar ../
 cd ..
 ```
 
-###Running the application
+### Running the application
 
 Run the following command in the cmd in order to execute the program..
 java -jar .jar
